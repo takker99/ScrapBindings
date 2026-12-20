@@ -1,1 +1,1 @@
-export * from "https://raw.githubusercontent.com/takker99/scrapbox-userscript-std/0.29.14/browser/dom/mod.ts";
+export * from "jsr:@cosense/std@0.33.0/browser/dom";
